@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="Stock watchlist panel preview">
+  <rect x="28" y="26" width="584" height="248" rx="14" fill="#ffffff" stroke="#d8dbe0" stroke-width="1.5"/>
+  <rect x="52" y="48" width="92" height="14" rx="7" fill="#eef0f3"/>
+  <rect x="156" y="53" width="140" height="7" rx="3.5" fill="#e8eaee"/>
+  <circle cx="594" cy="55" r="9" fill="#eef0f3"/>
+  <path d="M52 84h536" stroke="#eef0f3" stroke-width="2"/>
+  <rect x="52" y="98" width="20" height="20" rx="6" fill="#eef0f3"/>
+  <rect x="80" y="107" width="112" height="7" rx="3.5" fill="#d5d8dd"/>
+  <rect x="404" y="107" width="72" height="7" rx="3.5" fill="#d5d8dd"/>
+  <rect x="516" y="102" width="72" height="13" rx="6.5" fill="#f53f3f"/>
+  <path d="M52 134h536" stroke="#f2f3f5" stroke-width="1.5"/>
+  <rect x="52" y="142" width="20" height="20" rx="6" fill="#eef0f3"/>
+  <rect x="80" y="151" width="96" height="7" rx="3.5" fill="#d5d8dd"/>
+  <rect x="404" y="151" width="72" height="7" rx="3.5" fill="#d5d8dd"/>
+  <rect x="516" y="146" width="72" height="13" rx="6.5" fill="#00b42a"/>
+  <path d="M52 180h536" stroke="#f2f3f5" stroke-width="1.5"/>
+  <rect x="52" y="188" width="20" height="20" rx="6" fill="#eef0f3"/>
+  <rect x="80" y="197" width="104" height="7" rx="3.5" fill="#d5d8dd"/>
+  <rect x="404" y="197" width="72" height="7" rx="3.5" fill="#d5d8dd"/>
+  <rect x="516" y="192" width="72" height="13" rx="6.5" fill="#f53f3f"/>
+  <path d="M52 226h536" stroke="#f2f3f5" stroke-width="1.5"/>
+  <rect x="52" y="234" width="20" height="20" rx="6" fill="#eef0f3"/>
+  <rect x="80" y="243" width="88" height="7" rx="3.5" fill="#d5d8dd"/>
+  <rect x="404" y="243" width="72" height="7" rx="3.5" fill="#d5d8dd"/>
+  <rect x="516" y="238" width="72" height="13" rx="6.5" fill="#00b42a"/>
+</svg>

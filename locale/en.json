@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Stock quotes panel",
+    "description": "Adds a Stocks entry to the DSH desktop sidebar. Click it to open a watchlist of A-share quotes showing live price, change, open/high/low, volume, turnover, P/E and market cap, refreshed automatically. Add or remove symbols by 6-digit code, with the watchlist saved in the browser. Quotes come from a free multi-source fallback chain (East Money, then Tencent, then Sina) with no API key; the source that answered is shown in the panel. Data is a snapshot and may be delayed outside trading hours, and the panel is not investment advice.",
+    "detail": "docs/DETAIL.md"
+  }
+}

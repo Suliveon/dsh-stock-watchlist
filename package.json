@@ -1,0 +1,53 @@
+{
+  "name": "dsh-stock-watchlist",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "DSH 侧边栏「股票」入口：点击即可查看自选股实时行情，多源降级取数，无需 API Key。",
+  "license": "MIT",
+  "author": "Suliveon",
+  "homepage": "https://github.com/Suliveon/dsh-stock-watchlist#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Suliveon/dsh-stock-watchlist.git"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "stock",
+    "a-share",
+    "quotes",
+    "watchlist",
+    "sidebar"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}
